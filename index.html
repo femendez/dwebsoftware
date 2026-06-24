@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/jquery.min.js"></script>
+    <link rel="icon" type='imagen/png' href="./css/dbweb1.png">  
+    <title>Document</title>
+    <style>
+       div label{
+        display: block;
+        align-items: center;
+        text-align: center;
+        font-size: 1rem;
+        font-family: monospace;
+        font-weight: bold;
+        font-style: italic;
+       }
+       div{
+        height:  20%;
+        float: left;
+       }
+        img{
+        height: 300px;
+        padding: 10px;
+        margin-left: 20px;
+        border-radius: 15px;
+        border-color: aqua;
+        box-shadow: 5px 5px 5px red;
+        border-style:groove;
+       }
+       img:hover{
+        background-color: chartreuse;
+       }
+       img:active{
+        background-color: blue;
+       }
+       h1{
+        text-align: center;
+        text-shadow: 3px 3px 3px blue;
+        color: white;
+        font-size: 2.5rem;
+        font-family: monospace;
+        font-weight: bold;
+        font-style: italic;
+       }
+    </style>
+</head>
+<body>
+    <h1>Imprenta Digital Táchira</h1>
+    <div>
+    <img id="compras" src="./img/inventariofinal-removebg-preview.png" title ="Compras/Inventarios">
+    <label for="">Compras/Inventarios</label>
+    </div>
+    <div>
+    <img id = "ventas" src="./img/facturafinal-removebg-preview.png" title="Facturacion">
+    <label for="">Facturación/Ventas</label>
+    </div>
+    <div>
+    <img id="salir" src="./img/configuracion-removebg-preview.png" title="Facturacion">
+    <label for="">Configuración</label>
+    </div>
+    <div>
+    <img id="salir" src="./img/salir-removebg-preview.png" title="Facturacion">
+    <label for="">Inicio Sesión</label>
+    </div>
+    <script>
+        document.getElementById('compras').addEventListener('click',(e)=>{
+            alert('entro Compras')
+        })
+        document.getElementById('ventas').addEventListener('click',(e)=>{
+            alert('entro Ventas')
+        })
+        document.getElementById('salir').addEventListener('click',(e)=>{
+            alert('Cerro Sesión')
+        })
+    </script>
+</body>
+</html>
