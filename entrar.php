@@ -22,7 +22,7 @@ if (isset($_SESSION['nombreusuario'])) {
         <div style="background-color: black;">
             <label class="label1" style="font-style: italic; color:white">Inicio de Sesión</label>
         </div>
-        <form action="./cnn/conexion.php" method="post">
+        <form action="./cnn/conn.php" method="post">
             <label style="font-size: 0.8rem;">Usuario/Login</label>
             <input type="text" name="name" id="name" class="text-margin" placeholder="login" required />
             <label style="font-size: 0.8rem;">Contraseña/Password</label>

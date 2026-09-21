@@ -14,7 +14,7 @@ $password = "5O]#{V1b{oS(";
 
 $_SESSION['login'] = false;
 //$conn = mysqli_connect('host17.latinoamericahosting.com', 'dbwebsof_development', '5O]#{V1b{oS(', 'dbwebsof_development');
-$conn = mysqli_connect('localhost', 'root', '', 'sisfacedi');
+$conn = mysqli_connect('localhost', 'fmendez', 'M@ncior01', 'dwebsofware');
 if (!$conn) {
     echo '<script language="javascript">alert("No hay Conexion");windows.location.href="../index.php"</script>';
 } else {
